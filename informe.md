@@ -1,21 +1,21 @@
-# Índice HumanaIA · 2026-12-21
+# Índice HumanaIA · 2026-12-22
 
 Web medida: https://nueva.humannaia.com
 
 > Se mide la nueva web, la construida y aceptada, desde el 27/10/2026. Está sin indexar a propósito hasta el lanzamiento, por eso Lighthouse omite la auditoría «is-crawlable». La línea base del 21/10/2026 midió otra web (humannaia.com) y otras páginas: queda como referencia histórica y no se compara. Añade aquí cada página publicada. Las páginas legales no se miden: no son páginas de captación y su título corto es intencionado.
 
-**Índice: 100 / 100** · meta 85 · medido el 50 % del peso total
+**Índice: 99.1 / 100** · meta 85 · medido el 50 % del peso total
 
 - Línea base (2026-10-21, https://humannaia.com): 71.5. **Referencia histórica, no comparable:** se midió otra web, con otras páginas y sin omitir auditorías. No se calculan evolución ni avance hacia la meta frente a ella.
-- Evolución desde la medición anterior comparable (2026-12-20): **+0.1 %**
+- Evolución desde la medición anterior comparable (2026-12-21): **-0.9 %**
 
 ## Bloques
 
 | Bloque | Peso | Referencia histórica (no comparable) | Anterior | Actual | vs base | vs anterior |
 | --- | --- | --- | --- | --- | --- | --- |
-| Rendimiento | 20 % | 54.1 | 100 | 100 | — | 0 % |
+| Rendimiento | 20 % | 54.1 | 100 | 99.9 | — | -0.1 % |
 | Accesibilidad | 15 % | 95.1 | 100 | 100 | — | 0 % |
-| SEO técnico | 15 % | 71 | 99.6 | 100 | — | +0.4 % |
+| SEO técnico | 15 % | 71 | 100 | 97.2 | — | -2.8 % |
 | Contenido | 20 % | — | — | — | — | — |
 | Comprensión | 15 % | — | — | — | — | — |
 | Conversión | 15 % | — | — | — | — | — |
@@ -26,15 +26,15 @@ Sin nota manual todavía: Contenido, Comprensión, Conversión. Se rellenan en `
 
 | Página | Rendimiento | Accesibilidad | SEO | Buenas prácticas | LCP | CLS | TBT | Checklist SEO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| / | 97 | 96 | 100 | 100 | 2.23 s | 0 | 7 ms | 100 |
-| /servicios-humanaia/ | 98 | 100 | 100 | 100 | 1.87 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/consultoria-ia/ | 99 | 100 | 100 | 100 | 1.55 s | 0 | 4 ms | 100 |
-| /servicios-humanaia/automatizacion-procesos-ia/ | 99 | 100 | 100 | 100 | 1.64 s | 0 | 32 ms | 100 |
-| /servicios-humanaia/desarrollo-aplicaciones-software-webs/ | 99 | 100 | 100 | 100 | 1.61 s | 0 | 6 ms | 100 |
-| /servicios-humanaia/formacion-ia-empresas/ | 99 | 100 | 100 | 100 | 1.61 s | 0 | 1 ms | 100 |
-| /servicios-humanaia/escuela-negocios-ia/ | 99 | 100 | 100 | 100 | 1.75 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/ia-educacion-docentes/ | 99 | 100 | 100 | 100 | 1.55 s | 0 | 1 ms | 100 |
-| /preguntas-frecuentes/ | 97 | 100 | 100 | 100 | 1.81 s | 0 | 0 ms | 100 |
+| / | 89 | 96 | 89 | 100 | 2.33 s | 0 | 126 ms | 100 |
+| /servicios-humanaia/ | 93 | 100 | 89 | 100 | 1.57 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/consultoria-ia/ | 93 | 100 | 89 | 100 | 1.81 s | 0 | 4 ms | 100 |
+| /servicios-humanaia/automatizacion-procesos-ia/ | 95 | 100 | 89 | 100 | 1.57 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/desarrollo-aplicaciones-software-webs/ | 94 | 100 | 89 | 100 | 1.81 s | 0 | 1 ms | 100 |
+| /servicios-humanaia/formacion-ia-empresas/ | 95 | 100 | 89 | 100 | 1.89 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/escuela-negocios-ia/ | 95 | 100 | 100 | 100 | 1.57 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/ia-educacion-docentes/ | 92 | 100 | 89 | 100 | 1.53 s | 0 | 0 ms | 100 |
+| /preguntas-frecuentes/ | 90 | 100 | 89 | 100 | 1.89 s | 0 | 0 ms | 100 |
 
 ## Qué corregir (checklist SEO)
 
@@ -63,6 +63,7 @@ Enlaces internos comprobados: 12 · rotos: 0
 
 | Fecha | Índice | Cobertura | Etiqueta |
 | --- | --- | --- | --- |
+| 2026-12-22 | 99.1 | 50 % |  |
 | 2026-12-21 | 100 | 50 % |  |
 | 2026-12-20 | 99.9 | 50 % |  |
 | 2026-12-19 | 100 | 50 % |  |
@@ -92,6 +93,5 @@ Enlaces internos comprobados: 12 · rotos: 0
 | 2026-11-24 | 99.9 | 50 % |  |
 | 2026-11-23 | 99.9 | 50 % |  |
 | 2026-11-22 | 100 | 50 % |  |
-| 2026-11-21 | 100 | 50 % |  |
 
 _Generado automáticamente. INP no se puede medir en laboratorio: se usa TBT como aproximación hasta tener datos reales de usuarios._
