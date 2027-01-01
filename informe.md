@@ -1,4 +1,4 @@
-# Índice HumanaIA · 2026-12-31
+# Índice HumanaIA · 2027-01-01
 
 Web medida: https://nueva.humannaia.com
 
@@ -7,7 +7,7 @@ Web medida: https://nueva.humannaia.com
 **Índice: 100 / 100** · meta 85 · medido el 50 % del peso total
 
 - Línea base (2026-10-21, https://humannaia.com): 71.5. **Referencia histórica, no comparable:** se midió otra web, con otras páginas y sin omitir auditorías. No se calculan evolución ni avance hacia la meta frente a ella.
-- Evolución desde la medición anterior comparable (2026-12-30): **+0.1 %**
+- Evolución desde la medición anterior comparable (2026-12-31): **0 %**
 
 ## Bloques
 
@@ -15,7 +15,7 @@ Web medida: https://nueva.humannaia.com
 | --- | --- | --- | --- | --- | --- | --- |
 | Rendimiento | 20 % | 54.1 | 100 | 100 | — | 0 % |
 | Accesibilidad | 15 % | 95.1 | 100 | 100 | — | 0 % |
-| SEO técnico | 15 % | 71 | 99.6 | 100 | — | +0.4 % |
+| SEO técnico | 15 % | 71 | 100 | 100 | — | 0 % |
 | Contenido | 20 % | — | — | — | — | — |
 | Comprensión | 15 % | — | — | — | — | — |
 | Conversión | 15 % | — | — | — | — | — |
@@ -26,15 +26,15 @@ Sin nota manual todavía: Contenido, Comprensión, Conversión. Se rellenan en `
 
 | Página | Rendimiento | Accesibilidad | SEO | Buenas prácticas | LCP | CLS | TBT | Checklist SEO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| / | 94 | 96 | 100 | 100 | 2.08 s | 0 | 56 ms | 100 |
-| /servicios-humanaia/ | 99 | 100 | 100 | 100 | 1.9 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/consultoria-ia/ | 99 | 100 | 100 | 100 | 1.58 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/automatizacion-procesos-ia/ | 99 | 100 | 100 | 100 | 1.89 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/desarrollo-aplicaciones-software-webs/ | 100 | 100 | 100 | 100 | 1.58 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/formacion-ia-empresas/ | 100 | 100 | 100 | 100 | 1.58 s | 0 | 0 ms | 100 |
-| /servicios-humanaia/escuela-negocios-ia/ | 100 | 100 | 100 | 100 | 1.54 s | 0 | 22 ms | 100 |
-| /servicios-humanaia/ia-educacion-docentes/ | 99 | 100 | 100 | 100 | 1.9 s | 0 | 54 ms | 100 |
-| /preguntas-frecuentes/ | 100 | 100 | 100 | 100 | 1.58 s | 0 | 0 ms | 100 |
+| / | 98 | 96 | 100 | 100 | 2.19 s | 0 | 6 ms | 100 |
+| /servicios-humanaia/ | 100 | 100 | 100 | 100 | 1.41 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/consultoria-ia/ | 98 | 100 | 100 | 100 | 1.89 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/automatizacion-procesos-ia/ | 99 | 100 | 100 | 100 | 1.98 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/desarrollo-aplicaciones-software-webs/ | 100 | 100 | 100 | 100 | 1.51 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/formacion-ia-empresas/ | 99 | 100 | 100 | 100 | 1.86 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/escuela-negocios-ia/ | 99 | 100 | 100 | 100 | 1.92 s | 0 | 0 ms | 100 |
+| /servicios-humanaia/ia-educacion-docentes/ | 100 | 100 | 100 | 100 | 0.97 s | 0 | 0 ms | 100 |
+| /preguntas-frecuentes/ | 99 | 100 | 100 | 100 | 1.81 s | 0 | 0 ms | 100 |
 
 ## Qué corregir (checklist SEO)
 
@@ -63,6 +63,7 @@ Enlaces internos comprobados: 12 · rotos: 0
 
 | Fecha | Índice | Cobertura | Etiqueta |
 | --- | --- | --- | --- |
+| 2027-01-01 | 100 | 50 % |  |
 | 2026-12-31 | 100 | 50 % |  |
 | 2026-12-30 | 99.9 | 50 % |  |
 | 2026-12-29 | 99.6 | 50 % |  |
@@ -92,6 +93,5 @@ Enlaces internos comprobados: 12 · rotos: 0
 | 2026-12-05 | 100 | 50 % |  |
 | 2026-12-04 | 99.3 | 50 % |  |
 | 2026-12-03 | 100 | 50 % |  |
-| 2026-12-01 | 100 | 50 % |  |
 
 _Generado automáticamente. INP no se puede medir en laboratorio: se usa TBT como aproximación hasta tener datos reales de usuarios._
